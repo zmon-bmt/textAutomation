@@ -1,0 +1,147 @@
+﻿<Window x:Name="AppConfigUI" x:Class="TextAutomation.appConfigUI"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:xctk="http://schemas.xceed.com/wpf/xaml/toolkit"
+             xmlns:Properties="clr-namespace:TextAutomation.Properties"
+             xmlns:local="clr-namespace:TextAutomation"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             mc:Ignorable="d" Background="Gray" Title="App Config" Height="450" Width="600">
+    <!-- Increased Height -->
+    <Window.Resources>
+        <local:PaperSizeConverter x:Key="PaperSizeConverter"/>
+        <x:Array x:Key="PaperSizes" Type="{x:Type sys:String}">
+            <sys:String>A3</sys:String>
+            <sys:String>A4</sys:String>
+            <sys:String>A5</sys:String>
+            <sys:String>A6</sys:String>
+            <sys:String>letter</sys:String>
+        </x:Array>
+    </Window.Resources>
+    <Grid Margin="6">
+        <!-- Changed StackPanel to Grid -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <!-- Content area -->
+            <RowDefinition Height="Auto"/>
+            <!-- Button area -->
+        </Grid.RowDefinitions>
+
+        <TabControl x:Name="tabControl" Grid.Row="0">
+            <!-- Assign to first row -->
+            <TabItem Header="Font Settings">
+                <DataGrid x:Name="dataGridFont" ItemsSource="{Binding font}"
+                          AutoGenerateColumns="False"
+                          CanUserAddRows="True"
+                          CanUserDeleteRows="True">
+                    <DataGrid.Resources>
+                        <ContextMenu x:Key="ItemContextMenu">
+                            <MenuItem Header="Move Up" Click="MoveUp_Click" Tag="font"/>
+                            <MenuItem Header="Move to First" Click="MoveFirst_Click" Tag="font"/>
+                            <MenuItem Header="Move Down" Click="MoveDown_Click" Tag="font"/>
+                            <MenuItem Header="Move to Last" Click="MoveLast_Click" Tag="font"/>
+                            <Separator/>
+                            <MenuItem Header="Delete" Click="DeleteItem_Click" Tag="font"/>
+                            <!-- Removed Save from Context Menu -->
+                        </ContextMenu>
+                    </DataGrid.Resources>
+
+                    <DataGrid.RowStyle>
+                        <Style TargetType="DataGridRow">
+                            <Setter Property="ContextMenu" Value="{StaticResource ItemContextMenu}"/>
+                        </Style>
+                    </DataGrid.RowStyle>
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Description" Binding="{Binding Description}"/>
+                        <DataGridTextColumn Header="Font Name" Binding="{Binding name}"/>
+                        <DataGridTextColumn Header="Size" Binding="{Binding size}"/>
+                        <DataGridTextColumn Header="Spacing Before" Binding="{Binding spaceBefore}"/>
+                        <DataGridTextColumn Header="Spacing After" Binding="{Binding spaceAfter}"/>
+                        <!-- Line Spacing column was missing -->
+                        <DataGridTextColumn Header="Line Spacing" Binding="{Binding lineSpacing}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+            <TabItem Header="Page Settings" ToolTip="Đơn vị:cm, Nhập giá trị -1 để bỏ qua">
+                <DataGrid x:Name="dataGridPage" ItemsSource="{Binding page}"
+                          AutoGenerateColumns="False"
+                          CanUserAddRows="True"
+                          CanUserDeleteRows="True">
+                    <DataGrid.Resources>
+                        <ContextMenu x:Key="ItemContextMenu">
+                            <MenuItem Header="Move to First" Click="MoveFirst_Click"/>
+                            <MenuItem Header="Move Up" Click="MoveUp_Click"/>
+                            <MenuItem Header="Move Down" Click="MoveDown_Click"/>
+                            <MenuItem Header="Move to Last" Click="MoveLast_Click"/>
+                            <Separator/>
+                            <MenuItem Header="Delete" Click="DeleteItem_Click"/>
+                            <!-- Removed Save from Context Menu -->
+                        </ContextMenu>
+                    </DataGrid.Resources>
+
+                    <DataGrid.RowStyle>
+                        <Style TargetType="DataGridRow">
+                            <Setter Property="ContextMenu" Value="{StaticResource ItemContextMenu}"/>
+                        </Style>
+                    </DataGrid.RowStyle>
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Description" Binding="{Binding description}"/>
+                        <DataGridComboBoxColumn Header="Paper size" 
+       ItemsSource="{StaticResource PaperSizes}" SelectedItemBinding="{Binding psize}"/>
+                        <DataGridTextColumn Header="Left Margin" Binding="{Binding marginLeft}"/>
+                        <DataGridTextColumn Header="Right Margin" Binding="{Binding marginRight}"/>
+                        <DataGridTextColumn Header="Top Margin" Binding="{Binding marginTop}"/>
+                        <DataGridTextColumn Header="Bottom Margin" Binding="{Binding marginBottom}"/>
+                        <DataGridTextColumn Header="Header" Binding="{Binding header}"/>
+                        <DataGridTextColumn Header="Footer" Binding="{Binding footer}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+            <TabItem Header="Location">
+                <TabItem.Resources>
+                    <Style TargetType="Button">
+                        <Setter Property="Margin" Value="5"/>
+                        <Setter Property="MinHeight" Value="20"/>
+                    </Style>
+                </TabItem.Resources>
+                <StackPanel>
+                    <Expander Header="Config Location" IsExpanded="True">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <!-- Phần tự động co giãn cho TextBox -->
+                                <ColumnDefinition Width="Auto"/>
+                                <!-- Cột tự động cho nút ... -->
+                                <ColumnDefinition Width="Auto"/>
+                                <!-- Cột tự động cho nút Save -->
+                            </Grid.ColumnDefinitions>
+
+                            <TextBox Name="configLocation" Grid.Column="0" VerticalAlignment="Center"
+                 Text="{Binding Source={x:Static Properties:Settings.Default}, Path=configLocation, Mode=TwoWay}"
+                 Height="24"/>
+                            <Button Name="configLocationButton" Grid.Column="1" Content="..." 
+                Click="configLocationButton_Click" MinWidth="40" Height="24"/>
+
+                            <Button Name="btnConfigSave" Grid.Column="2" Content="Save" 
+                Click="btnConfigSave_Click" ToolTip="Lưu config" Width="60" Height="24"/>
+                        </Grid>
+                    </Expander>
+
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Information">
+                <StackPanel>
+                    <Label Content="Author: Zeromons" FontWeight="Bold"/>
+                    <Label Content="Version: 1.0" />
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+
+        <!-- Button Area -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="OK" Width="80" Margin="0,0,10,0" IsDefault="True" Click="btnOk_Click"/>
+            <Button Content="Cancel" Width="80" IsCancel="True" Click="btnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,161 @@
+{
+  "userstyles": [
+    {
+      "NameLocal": "Heading 1 Enhanced",
+      "styleProperties": {
+        "NameLocal": "Heading 1 Enhanced",
+        "QuickStyle": true,
+        "Description": "Enhanced Heading 1 Style",
+        "LanguageID": "wdEnglishUS",
+        "BaseStyle": "Heading 1",
+        "type": "wdStyleTypeParagraph",
+        "AutomaticallyUpdate": true
+      },
+      "fontProperties": {
+        "Bold": true,
+        "ColorIndex": "wdBlue",
+        "Italic": false,
+        "FontName": "Calibri Light",
+        "Size": 16.0
+      },
+      "paragraphProperties": {
+        "SpaceBefore": 12.0,
+        "SpaceAfter": 6.0,
+        "LineSpacing": 1.15,
+        "LineSpacingRule": "wdLineSpaceMultiple",
+        "Alignment": "wdAlignParagraphJustify"
+      },
+      "IsTabstopPosition": false,
+      "tabstops": [],
+      "tabstopsAuto": {
+        "Columns": 4,
+        "MarginLeft": 36.0,
+        "FirstTab": true,
+        "LastTab": false
+      }
+    },
+    {
+      "NameLocal": "Body Text Indented",
+      "styleProperties": {
+        "NameLocal": "Body Text Indented",
+        "QuickStyle": true,
+        "Description": "Standard body text with first line indent",
+        "LanguageID": "wdEnglishUS",
+        "BaseStyle": "Normal",
+        "type": "wdStyleTypeParagraph",
+        "AutomaticallyUpdate": false
+      },
+      "fontProperties": {
+        "FontName": "Times New Roman",
+        "Size": 12.0
+      },
+      "paragraphProperties": {
+        "FirstLineIndent": 36.0,
+        "LineSpacing": 12.0,
+        "LineSpacingRule": "wdLineSpaceSingle",
+        "Alignment": "wdAlignParagraphJustify"
+      },
+      "IsTabstopPosition": true,
+      "tabstops": [
+        {
+          "Position": 133.0,
+          "Alignment": "wdAlignTabCenter",
+          "Leader": "wdTabLeaderSpaces"
+        },
+        {
+          "Position": 23.0,
+          "Alignment": "wdAlignTabCenter",
+          "Leader": "wdTabLeaderDots"
+        }
+      ],
+      "tabstopsAuto": {
+        "Columns": 0,
+        "MarginLeft": 0.0,
+        "FirstTab": false,
+        "LastTab": false
+      }
+    },
+    {
+      "NameLocal": "My Styles",
+      "styleProperties": {
+        "NameLocal": "My Styles",
+        "QuickStyle": true,
+        "Description": "Không ghi chú",
+        "LanguageID": "wdEnglishUS",
+        "BaseStyle": "abcd",
+        "type": "wdStyleTypeParagraph",
+        "AutomaticallyUpdate": true
+      },
+      "fontProperties": {
+        "Bold": true,
+        "ColorIndex": "wdRed",
+        "Size": 13.0
+      },
+      "paragraphProperties": {
+        "FirstLineIndent": 21.25,
+        "SpaceAfter": 2.0
+      },
+      "IsTabstopPosition": true,
+      "tabstops": [],
+      "tabstopsAuto": {
+        "Columns": 0,
+        "MarginLeft": 0.0,
+        "FirstTab": false,
+        "LastTab": false
+      }
+    },
+    {
+      "NameLocal": "pplk",
+      "styleProperties": {
+        "NameLocal": "pplk",
+        "QuickStyle": false,
+        "Description": "Demo2",
+        "LanguageID": "wdEnglishUS",
+        "BaseStyle": "abcd",
+        "type": "wdStyleTypeParagraph",
+        "AutomaticallyUpdate": false
+      },
+      "fontProperties": {
+        "Bold": true,
+        "ColorIndex": "wdRed",
+        "Size": 13.0
+      },
+      "paragraphProperties": {
+        "FirstLineIndent": 21.25,
+        "SpaceAfter": 2.0
+      },
+      "IsTabstopPosition": true,
+      "tabstops": [],
+      "tabstopsAuto": {
+        "Columns": 0,
+        "MarginLeft": 0.0,
+        "FirstTab": false,
+        "LastTab": false
+      }
+    },
+    {
+      "NameLocal": "Tuyệt vời",
+      "styleProperties": {
+        "NameLocal": "Tuyệt vời",
+        "QuickStyle": false,
+        "Description": "Font: Bold, Style: Show in the Styles gallery\r    Based on: abcd",
+        "LanguageID": "wdEnglishUS",
+        "BaseStyle": "abcd_styles",
+        "type": "wdStyleTypeParagraph",
+        "AutomaticallyUpdate": false
+      },
+      "fontProperties": {
+        "Bold": true
+      },
+      "paragraphProperties": {},
+      "IsTabstopPosition": true,
+      "tabstops": [],
+      "tabstopsAuto": {
+        "Columns": 0,
+        "MarginLeft": 0.0,
+        "FirstTab": false,
+        "LastTab": false
+      }
+    }
+  ]
+}

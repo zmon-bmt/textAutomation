@@ -1,0 +1,268 @@
+{
+  "workflows": [
+    {
+      "flowName": "báo cáo",
+      "flowDescription": "Không có số la mã, bắt đầu từ 1.1, Tùy theo file mà cài đặt",
+      "isSkipTable": true,
+      "isSkipInlineShape": true,
+      "isSkipLeveling": false,
+      "rules": [
+        {
+          "name": "Tiêu đề",
+          "description": "Chữ in hoa-LV 1",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 0,
+          "regexPattern": "",
+          "isCaseSensitive": 1,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 1
+        },
+        {
+          "name": "Tiêu đề",
+          "description": "Bắt đầu bằng->Chương",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 13,
+          "regexPattern": "^(Chương )\\d+[\\.:–\\-]?[ \\t]*.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 1
+        },
+        {
+          "name": "Mục cấp 1",
+          "description": "Lv2 Có lựa chọn các chuẩn có sẵn",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 7,
+          "regexPattern": "^(\\d+\\.\\d+)[\\.:–\\-]?[ \\t]+.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 2
+        },
+        {
+          "name": "Mục cấp 2",
+          "description": "Lv3",
+          "priority": 2,
+          "isEnabled": true,
+          "indexPattern": 8,
+          "regexPattern": "^(\\d+\\.\\d+\\.\\d+)[\\.:–\\-]?[ \\t]+.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 3
+        },
+        {
+          "name": "Mục cấp 3",
+          "description": "Lv4",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 9,
+          "regexPattern": "^(\\d+\\.\\d+\\.\\d+\\.\\d+)[\\.:–\\-]?[ \\t]+.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 4
+        },
+        {
+          "name": "Bản đồ",
+          "description": "Bắt theo regex-LV7 (hoặc cần thì gán style)",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 13,
+          "regexPattern": "^(Bản đồ )\\d+[\\.:–\\-]?[ \\t]*.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 7
+        },
+        {
+          "name": "Bảng-LV8",
+          "description": "Theo regex có sẵn",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 11,
+          "regexPattern": "^(Bảng )\\d+[\\.:–\\-]?[ \\t]*.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 8
+        }
+      ]
+    },
+    {
+      "flowName": "MLever3 - ss",
+      "flowDescription": "Số 123",
+      "isSkipTable": true,
+      "isSkipInlineShape": true,
+      "isSkipLeveling": true,
+      "rules": [
+        {
+          "name": "Lv3",
+          "description": "Description of the rule",
+          "priority": 4,
+          "isEnabled": true,
+          "indexPattern": 1,
+          "regexPattern": "^([IVXLCDM]+)[\\.:–\\-]?[ \\t]+.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoTrue",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "flowName": "New Workflow",
+      "flowDescription": "Description of the workflow",
+      "isSkipTable": true,
+      "isSkipInlineShape": true,
+      "isSkipLeveling": true,
+      "rules": [
+        {
+          "name": "New Rule",
+          "description": "Description of the rule",
+          "priority": 4,
+          "isEnabled": true,
+          "indexPattern": 10,
+          "regexPattern": "^(Hình )\\d+[\\.:–\\-]?[ \\t]*.+$",
+          "isCaseSensitive": 1,
+          "isBold": "msoTrue",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "td1",
+          "level": 0
+        }
+      ]
+    },
+    {
+      "flowName": "Metaline",
+      "flowDescription": "Description of the workflow",
+      "isSkipTable": true,
+      "isSkipInlineShape": true,
+      "isSkipLeveling": false,
+      "rules": [
+        {
+          "name": "DefaultRule",
+          "description": "This is a default rule template.",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 1,
+          "regexPattern": "^([IVXLCDM]+)[\\.:–\\-]?[ \\t]+.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "Normal",
+          "level": 0
+        }
+      ]
+    },
+    {
+      "flowName": "paparazi",
+      "flowDescription": "Description of the workflow",
+      "isSkipTable": true,
+      "isSkipInlineShape": false,
+      "isSkipLeveling": true,
+      "rules": [
+        {
+          "name": "DefaultRule",
+          "description": "This is a default rule template.",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 0,
+          "regexPattern": "",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "Normal",
+          "level": 0
+        }
+      ]
+    },
+    {
+      "flowName": "Auto Leveling_noBold",
+      "flowDescription": "Default formatting workflow for common document styles",
+      "isSkipTable": true,
+      "isSkipInlineShape": true,
+      "isSkipLeveling": false,
+      "rules": [
+        {
+          "name": "Upper Case",
+          "description": "This is a default rule template.",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 0,
+          "regexPattern": "",
+          "isCaseSensitive": 1,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 1,
+          "targetStyle": "",
+          "level": 1
+        },
+        {
+          "name": "LV1",
+          "description": "Format chapter and main section headings",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 6,
+          "regexPattern": "^(\\d+)[\\.:–\\-]?[ \\t]+.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoTrue",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 2
+        },
+        {
+          "name": "Heading 2",
+          "description": "Format subsection headings",
+          "priority": 2,
+          "isEnabled": true,
+          "indexPattern": 7,
+          "regexPattern": "^(\\d+\\.\\d+)[\\.:–\\-]?[ \\t]+.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 3
+        },
+        {
+          "name": "lv3",
+          "description": "This is a default rule template.",
+          "priority": 1,
+          "isEnabled": true,
+          "indexPattern": 8,
+          "regexPattern": "^(\\d+\\.\\d+\\.\\d+)[\\.:–\\-]?[ \\t]+.+$",
+          "isCaseSensitive": 0,
+          "isBold": "msoNone",
+          "isItalic": "msoNone",
+          "alignment": 0,
+          "targetStyle": "",
+          "level": 4
+        }
+      ]
+    }
+  ]
+}

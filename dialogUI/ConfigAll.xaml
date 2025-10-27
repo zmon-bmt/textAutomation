@@ -1,0 +1,23 @@
+﻿<Window x:Class="TextAutomation.allConfigUI"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+xmlns:local="clr-namespace:TextAutomation"
+mc:Ignorable="d"
+Title="All Config" Height="450" Width="800">
+    <TabControl>
+        <TabItem Header="App Config">
+            <local:appConfigUI/>
+        </TabItem>
+        <TabItem Header="Auto Levels">
+            <local:autoLevels/>
+        </TabItem>
+        <TabItem Header="Auto Styles">
+            <local:autoStyles/>
+        </TabItem>
+        <!--<TabItem Header="Rule Edit">
+            <local:ruleEdit/>
+        </TabItem>-->
+    </TabControl>
+</Window>

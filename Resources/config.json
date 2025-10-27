@@ -1,0 +1,100 @@
+{
+  "font": [
+    {
+      "Description": "Mặc định_13",
+      "name": "Times New Roman",
+      "size": 13.0,
+      "spaceBefore": 0.0,
+      "spaceAfter": 0.0,
+      "lineSpacing": 1.15
+    },
+    {
+      "Description": "Arial",
+      "name": "Arial",
+      "size": 14.0,
+      "spaceBefore": 2.0,
+      "spaceAfter": 2.0,
+      "lineSpacing": 1.5
+    },
+    {
+      "Description": "Cô Diệu",
+      "name": "Times New Roman",
+      "size": 11.0,
+      "spaceBefore": 2.0,
+      "spaceAfter": 0.0,
+      "lineSpacing": 1.0
+    }
+  ],
+  "page": [
+    {
+      "description": "Cô Diệu",
+      "pageSize": "custom",
+      "autoMargin": true,
+      "marginLeft": 2.5,
+      "marginRight": 2.5,
+      "marginTop": 1.9,
+      "marginBottom": 2.1,
+      "header": 1.2,
+      "footer": 1.4,
+      "pageWidth": 17.0,
+      "pageHeight": 24.0
+    },
+    {
+      "description": "Default Page",
+      "pageSize": "A4",
+      "autoMargin": true,
+      "marginLeft": 3.0,
+      "marginRight": 2.0,
+      "marginTop": 2.0,
+      "marginBottom": 2.0,
+      "header": 1.27,
+      "footer": 1.27,
+      "pageWidth": 0.0,
+      "pageHeight": 0.0
+    },
+    {
+      "description": "tietkiem",
+      "pageSize": "A4",
+      "autoMargin": true,
+      "marginLeft": 1.0,
+      "marginRight": 1.0,
+      "marginTop": 1.0,
+      "marginBottom": 1.0,
+      "header": 1.0,
+      "footer": 1.0,
+      "pageWidth": 0.0,
+      "pageHeight": 0.0
+    },
+    {
+      "description": "TiếngAnh",
+      "pageSize": "A5",
+      "autoMargin": true,
+      "marginLeft": 4.0,
+      "marginRight": 1.0,
+      "marginTop": 2.0,
+      "marginBottom": 3.0,
+      "header": 1.0,
+      "footer": 1.0,
+      "pageWidth": 0.0,
+      "pageHeight": 0.0
+    },
+    {
+      "description": "Custom S",
+      "pageSize": "custom",
+      "autoMargin": true,
+      "marginLeft": 4.0,
+      "marginRight": 1.0,
+      "marginTop": 2.0,
+      "marginBottom": 3.0,
+      "header": 1.0,
+      "footer": 1.0,
+      "pageWidth": 17.0,
+      "pageHeight": 24.0
+    }
+  ],
+  "tabDotRight": {
+    "tabAlign": null,
+    "tabType": "chkTabTypeDotted",
+    "tabClear": true
+  }
+}
